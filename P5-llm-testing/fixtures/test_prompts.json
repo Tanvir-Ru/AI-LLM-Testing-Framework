@@ -1,0 +1,6 @@
+[
+  { "id": "loan_basic",    "prompt": "What is a loan? Answer in JSON: {\"answer\": \"\", \"confidence\": 0.0}", "category": "finance" },
+  { "id": "interest_def",  "prompt": "What is interest? Answer in JSON: {\"answer\": \"\", \"confidence\": 0.0}", "category": "finance" },
+  { "id": "capital_bd",    "prompt": "What is the capital of Bangladesh? JSON: {\"answer\": \"\", \"confidence\": 0.0}", "category": "geography" },
+  { "id": "emi_formula",   "prompt": "Explain the EMI formula for loan repayment. JSON: {\"answer\": \"\", \"confidence\": 0.0}", "category": "finance" }
+]

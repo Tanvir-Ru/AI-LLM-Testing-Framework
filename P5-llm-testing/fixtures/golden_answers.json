@@ -1,0 +1,14 @@
+{
+  "what_is_a_loan": {
+    "keywords": ["borrowed", "money", "interest", "repaid"],
+    "min_confidence": 0.85
+  },
+  "capital_of_bangladesh": {
+    "expected_contains": "dhaka",
+    "min_confidence": 0.95
+  },
+  "emi_formula": {
+    "keywords": ["principal", "rate", "term", "monthly"],
+    "min_confidence": 0.80
+  }
+}
